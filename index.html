@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <title> اقرأ </title>
+
+   <!--  css file  -->
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/bootstrap-icons.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <!---->
+</head>
+<body>
+   <!-- strat nav link -->
+  <nav class="  navbar navbar-dark bg-dark fixed-top">
+  <div class="container-fluid ">
+    <a class="navbar-brand text-white " href="#"><h1 style="margin-left: 10px ;"> أقرأ </h1></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar" aria-labelledby="offcanvasDarkNavbarLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">ترتيل </h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="index.html" href="#">الصفحة الرئيسية</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#moshaf.html">المصحف</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#sound.html">الصوتيات </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#azkar.html">الأذكار </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#liprary.html">المكتبة</a>
+          </li>
+        </ul>
+        <form class="d-flex mt-3" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+          <button class="btn btn-secondary" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</nav>
+   <!-- end  nav link -->
+    <!-- strat setion one  -->
+ <header class= "  hero text-center">
+  <div class="overlay  flex-column  ">
+    <h1 class=" mb-3">
+      إِنَّا أَنزَلْنَاهُ قُرْآنًا عَرَبِيًّا لَعَلَّكُمْ تَعْقِلُونَ
+    </h1>
+    <p class="text-white fs-5">
+      مرحباً بك في موقعنا الإسلامي  
+      <br>
+      نسعى لنشر العلم والمعرفة بما يرضي الله
+    </p>
+  </div>
+</header>
+      <!-- end scton tow -->
+    <!-- strat section -tow -->
+  
+      <div class="container index-section-tow">
+        <h1> رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ </h1>
+    <h5 class="text-center ">مواقيت الصلاة &amp; التقويم الهجري</h5>
+    <div class="card">
+      <div class="flex">
+        <div class="search-wrapper" style="flex:2;">
+          <label class="label" for="searchInput">ابحث عن محافظة أو دولة</label>
+          <input type="text" id="searchInput" placeholder=" ابحث هنا . . .  " aria-label="بحث"/>
+        </div>
+        <div style="flex:1; min-width:140px;">
+          <label class="label" for="citySelect">اختار مكان  </label>
+          <select id="citySelect">
+          </select>
+        </div>
+      </div>
+      <div class="prayer-times" aria-label="مواقيت الصلاة">
+        <div class="time-box">
+          <strong>الفجر</strong>
+          <div class="time" id="fajr">--:--</div>
+        </div>
+        <div class="time-box">
+          <strong>الظهر</strong>
+          <div class="time" id="dhuhr">--:--</div>
+        </div>
+        <div class="time-box">
+          <strong>العصر</strong>
+          <div class="time" id="asr">--:--</div>
+        </div>
+        <div class="time-box">
+          <strong>المغرب</strong>
+          <div class="time" id="maghrib">--:--</div>
+        </div>
+        <div class="time-box">
+          <strong>العشاء</strong>
+          <div class="time" id="isha">--:--</div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div id="hijriCalendar" class="calendar">
+      </div>
+    </div>
+  </div>
+
+
+
+    <!-- end  section -tow -->
+     <!--  start section three -->
+    <section class="  container index-section-three">
+      <h2 class="text-center ">الخدمات</h2>
+      <div class="row gab-4">
+        <div class="col-xl-2 col-lg-4 col-md-4 col-sm-4 col-6">
+         <a href="#">مواقيت الصلاة 
+          <br>
+            <img width="60" height="60" src="https://img.icons8.com/bubbles/100/apple-clock.png" alt="img"/>
+        </a> 
+        </div>
+        <div class="col-xl-2 col-lg-4 col-md-4 col-sm-4 col-6">
+          <a href="#"> المصحف المرتل 
+            <br>
+            <img width="60" height="60" src="https://img.icons8.com/stickers/100/koran.png" alt="img"/>
+          </a> 
+        </div>
+        <div class="col-xl-2 col-lg-4 col-md-4 col-sm-4 col-6">
+          <a href="#"> الأذكار  
+            <br>
+            <img width="60" height="60" src="https://img.icons8.com/plasticine/100/praying-man--v1.png" alt="img"/>
+          </a> 
+        </div>
+        <div class="col-xl-2 col-lg-4 col-md-4 col-sm-4 col-6">
+          <a href="#"> قصص الأنبياء  
+            <br>
+             <img width="60" height="60" src="https://img.icons8.com/bubbles/100/book-and-pencil.png" alt="img"/>
+          </a> 
+        </div>
+        <div class="col-xl-2 col-lg-4 col-md-4 col-sm-4 col-6">
+          <a href="#"> صوتيات  
+             <br>
+             <img width="60" height="60" src="https://img.icons8.com/color/48/audio-wave--v1.png" alt="img"/>
+          </a> 
+        </div>
+        <div class="col-xl-2 col-lg-4 col-md-4 col-sm-4 col-6">
+          <a href="#">المكتبة  
+          <br>
+          <img width="60" height="60" src="https://img.icons8.com/stickers/100/homework.png" alt="img"/>
+        </a> 
+        </div>
+      </div>
+    </section>
+     <!--  end section three -->
+       <!-- strat section  four -->
+        <section class="container index-section-four ">
+      <h2 class="text-center ">نبذة عنا </h2>
+      <div class="  row gab-4">
+        
+        <div class="col-xl-12 col-lg-12 col-md-12 col-sm-12 col-12">
+             <p>
+              <span>بسم الله الرحمن الرحيم </span>
+           <br>
+           
+            الحمد لله الذي انزل القرآن الكريم هديً ورحمة للعالمين , والصلاة والسلام علي اشرف المرسلين , سيدنا محمد صلي الله عليه وسلم, الذي أُرسل ليتمم مكارم الاخلاق 
+            <br>
+            مرحبا بكم في موقعنا الإلكتروني , الذي يهدف الي نشر المعرفة الدينية والثقافة الإسلامية وتقديم المعلومات المفيدة والنافعة , ونأمل أن يكون موقعنا مصدراً للفائدة والهداية , وأن ياسهم في تعزيز الفهم والتواصل بين المسلمين
+            <span>
+              <br>
+              نسأل الله أن يوفقنا لما فيه خير وصلاح وأن يجعل هذا الموقع في ميزان حسناتنا 
+              
+            </span>
+            <br>
+            والسلام عليكم ورحمة الله وبركاته
+            </p>
+          </div>
+      
+     
+      </div>
+    </section>
+       <!-- end  section  four -->
+    <!-- footer -->
+    <!-- JAVASCRIPT FILES -->
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/jquery.sticky.js"></script>
+    <script src="js/click-scroll.js"></script>
+    <script src="js/custom.js"></script>
+
+
+
+  
